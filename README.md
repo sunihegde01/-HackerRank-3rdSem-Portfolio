@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains five HackerRank algorithmic problem solutions written in C++. The solutions are organized by problem, with each implementation in its own `solution.cpp` file.
+This repository is a HackerRank problem-solving portfolio for the 3rd semester. It contains five algorithmic problem solutions written in C++, with each implementation in its own `solution.cpp` file.
 
 ## Problem Solutions
 
